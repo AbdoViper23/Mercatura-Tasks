@@ -1,83 +1,72 @@
 # Mercatura-Tasks
 
-مشروع شامل يحتوي على مهام وتطبيقات مختلفة في مجال التكنولوجيا والبرمجة.
-
-## 📁 محتويات المشروع
+## 📁 Project Contents
 
 ### Auction-Risein final project
-مشروع مزاد إلكتروني مبني باستخدام:
+An electronic auction project built using:
 - **Backend**: Rust + Internet Computer Protocol (ICP)
-- **Frontend**: React + TypeScript + Vite
+- **Frontend**: Next.JS
 - **Blockchain**: DFX framework
 
-## 🚀 التقنيات المستخدمة
+## 🚀 Technologies Used
 
-- **Rust**: للبرمجة الخلفية
-- **React**: لإطار العمل الأمامي
-- **TypeScript**: للبرمجة الآمنة
-- **Vite**: لأداة البناء
-- **DFX**: لإطار عمل Internet Computer
-- **SCSS**: لتصميم الأنماط
+- **Rust**: For backend programming
+- **Next.JS**: For frontend framework
+- **TypeScript**: For type-safe programming
+- **DFX**: For Internet Computer framework
+- **SCSS**: For styling
 
-## 📋 المتطلبات
+## 📋 Requirements
 
-- Node.js (v16 أو أحدث)
-- Rust (أحدث إصدار)
+- Node.js (v16 or later)
+- Rust (latest version)
 - DFX CLI
 - Git
 
-## 🛠️ التثبيت والتشغيل
+## 🛠️ Installation and Setup
 
-### تثبيت المتطلبات الأساسية
+### Installing Basic Requirements
 
 ```bash
-# تثبيت Rust
+# Install Rust
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 
-# تثبيت DFX
+# Install DFX
 sh -ci "$(curl -fsSL https://internetcomputer.org/install.sh)"
 
-# تثبيت Node.js (إذا لم يكن مثبتاً)
+# Install Node.js (if not installed)
 curl -fsSL https://deb.nodesource.com/setup_lts.x | sudo -E bash -
 sudo apt-get install -y nodejs
 ```
 
-### تشغيل المشروع
+### Running the Project
 
 ```bash
-# الانتقال إلى مجلد المشروع
+# Navigate to project directory
 cd "Auction-Risein final project"
 
-# تثبيت التبعيات
+# Install dependencies
 npm install
 
-# تشغيل DFX
+# Start DFX
 dfx start --background
 
-# بناء وتشغيل المشروع
+# Build and deploy the project
 dfx deploy
 ```
 
-## 📝 ملاحظات
+## 📝 Notes
 
-- المشروع جاهز للرفع على GitHub
-- تم إعداد ملف `.gitignore` شامل
-- يمكن إضافة مشاريع جديدة في المستقبل
+- Project is ready for GitHub upload
+- Comprehensive `.gitignore` file is set up
+- New projects can be added in the future
 
-## 🤝 المساهمة
+## 🤝 Contributing
 
-نرحب بالمساهمات! يرجى:
-1. عمل Fork للمشروع
-2. إنشاء branch جديد للميزة
-3. عمل Commit للتغييرات
-4. عمل Push للـ branch
-5. إنشاء Pull Request
+We welcome contributions! Please:
+1. Fork the project
+2. Create a new branch for your feature
+3. Commit your changes
+4. Push to the branch
+5. Create a Pull Request
 
-## 📄 الترخيص
-
-هذا المشروع مرخص تحت رخصة MIT.
-
----
-
-**تم إنشاؤه بواسطة**: AbdoViper23
-**تاريخ الإنشاء**: 2024 
