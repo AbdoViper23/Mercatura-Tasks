@@ -1,0 +1,22 @@
+type AuctionData = record {
+  start_price : nat64;
+  started : bool;
+  owner : principal;
+  winner : principal;
+  finished : bool;
+  token_url : text;
+  max_price : nat64;
+  balances : vec record { principal; nat64 };
+  end_at : nat64;
+};
+type Result = variant { Ok : nat64; Err : text };
+type Result_1 = variant { Ok; Err : text };
+service : {
+  bid : (nat64, nat64) -> (Result);
+  list : () -> (vec AuctionData) query;
+  new_auction : (nat64, nat64, text) -> (Result);
+  start : (nat64) -> (Result_1);
+  stop : (nat64) -> (Result_1);
+  update : (nat64, text) -> (Result_1);
+  withdraw : (nat64) -> (Result);
+}

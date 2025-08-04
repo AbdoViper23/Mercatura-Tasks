@@ -1,0 +1,27 @@
+{
+  "canisters": {
+    "Auction_backend": {
+      "candid": "src/Auction_backend/Auction_backend.did",
+      "package": "Auction_backend",
+      "type": "rust"
+    },
+    "Auction_frontend": {
+      "dependencies": [
+        "Auction_backend"
+      ],
+      "source": [
+        "src/Auction_frontend/dist"
+      ],
+      "type": "assets",
+      "workspace": "Auction_frontend"
+    }
+  },
+  "defaults": {
+    "build": {
+      "args": "",
+      "packtool": ""
+    }
+  },
+  "output_env_file": ".env",
+  "version": 1
+}
